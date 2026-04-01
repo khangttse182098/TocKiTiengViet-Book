@@ -1,0 +1,415 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Chapter 1 - TocKiTiengViet</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-2459343d.css">
+        <link rel="stylesheet" href="css/chrome-ae938929.css">
+        <link rel="stylesheet" href="css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "searchindex-afb3c465.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="toc-c022006f.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">TocKiTiengViet</h1>
+
+                    <div class="right-buttons">
+                        <a href="print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="bộ-gõ-tốc-kí-tiếng-việt"><a class="header" href="#bộ-gõ-tốc-kí-tiếng-việt">Bộ gõ tốc kí tiếng Việt</a></h1>
+<p><strong>Lưu ý:</strong> Muốn tìm hiểu thêm hay có gì chưa hiểu thì <a href="https://huynhtrankhanh.com">nhắn tin mình nhé</a>.</p>
+<p>Bộ gõ này lấy cảm hứng cực mạnh từ https://github.com/user202729/plover_vi của anh <a href="https://vietnam.vnanet.vn/vietnamese/tin-tuc/bui-hong-duc-chang-trai-vang-voi-diem-so-tuyet-doi-tai-olympic-tin-hoc-quoc-te-244171.html">Bùi Hồng Đức</a>.</p>
+<p>Để sử dụng bộ gõ này, ta cần phải</p>
+<ul>
+<li>Kiếm một bàn phím hỗ trợ NKRO (nhận nhiều phím cùng lúc)
+<ul>
+<li>Để kiểm tra, vô trang https://www.mechanical-keyboard.org/key-rollover-test/ rồi cố ấn nhiều phím xem thử nó nhận hết không. Nhớ đè nhiều phím vô nha.</li>
+<li>Bàn phím cơ có khả năng cao đã có NKRO rồi, còn bàn phím mà ở trên laptop thì khả năng cao là không có NKRO.</li>
+</ul>
+</li>
+<li>Cài Plover: https://github.com/openstenoproject/plover</li>
+<li>Cài plugin plover-python-dictionary: https://plover.readthedocs.io/en/latest/dict_formats.html#programmatic-dictionaries</li>
+</ul>
+<p>Sau khi cài hai thứ này xong, tải file parse.py về rồi nạp vào.</p>
+<p>Cơ chế ráp vần của bộ gõ này tuân theo quy tắc chính tả tiếng Việt. Để gõ một âm tiết, ta cần tách nó thành phụ âm đầu, âm đệm, nguyên âm, phụ âm cuối và thanh. Sau khi tách các phần xong, ta có thể xác định tổ hợp phím cần bấm.</p>
+<h2 id="phương-pháp-tách-âm-tiết-thành-các-thành-phần"><a class="header" href="#phương-pháp-tách-âm-tiết-thành-các-thành-phần">Phương pháp tách âm tiết thành các thành phần</a></h2>
+<p>Để xác định tổ hợp phím cần gõ cho một âm tiết tiếng Việt bằng bộ gõ tốc kí này, trước hết ta cần phân tích âm tiết đó thành 5 thành phần cơ bản theo cấu trúc ngữ âm và quy tắc chính tả tiếng Việt. Các thành phần này bao gồm:</p>
+<ol>
+<li>
+<p><strong>Thanh điệu:</strong> Là dấu thanh của âm tiết (sắc, huyền, hỏi, ngã, nặng). Nếu âm tiết không có dấu thanh, nó thuộc thanh ngang (không dấu). Thanh điệu thường được đặt trên hoặc dưới nguyên âm chính.</p>
+<ul>
+<li><em>Ví dụ:</em> Trong từ “tiếng”, thanh điệu là thanh <strong>sắc</strong>. Trong từ “huyền”, thanh điệu là thanh <strong>huyền</strong>. Trong từ “học”, thanh điệu là thanh <strong>nặng</strong>. Từ “ba” có thanh <strong>ngang</strong>.</li>
+</ul>
+</li>
+<li>
+<p><strong>Phụ âm cuối:</strong> Là phụ âm (hoặc bán nguyên âm) đứng cuối cùng của âm tiết, sau nguyên âm chính. Các phụ âm cuối trong tiếng Việt bao gồm <em>p, t, c, ch, n, m, ng, nh</em>. Ngoài ra, các bán nguyên âm cuối đóng vai trò như phụ âm cuối là <em>o/u</em> (như trong <em>ao, au, eo, êu, iu, ưu</em>) và <em>i/y</em> (như trong <em>ai, ay, oi, ôi, ơi, ui, ưi</em>).
+Trong hệ thống tốc kí này, dựa vào bảng Âm Cuối:</p>
+<ul>
+<li>Âm cuối <strong>o/u</strong> được đại diện bởi chữ ‘w’, gõ bằng tổ hợp phím <strong>F</strong>. Bộ gõ sẽ tự động quyết định dùng ‘o’ hay ‘u’ dựa vào nguyên âm chính đi trước (ví dụ: ‘a’ + ‘w’/‘F’ -&gt; “ao”, nhưng ‘ê’ + ‘w’/‘F’ -&gt; “êu”, ‘ă’ + ‘w’/‘F’ -&gt; “au”).</li>
+<li>Âm cuối <strong>i/y</strong> được đại diện bởi chữ ‘j’, gõ bằng tổ hợp phím <strong>FP</strong>. Bộ gõ sẽ tự động quyết định dùng ‘i’ hay ‘y’ dựa vào nguyên âm chính đi trước (ví dụ: ‘a’ + ‘j’/‘FP’ -&gt; “ai”, nhưng ‘ă’ + ‘j’/‘FP’ -&gt; “ay”, ‘â’ + ‘j’/‘FP’ -&gt; “ây”).</li>
+<li><em>Ví dụ:</em> Trong “bàn”, phụ âm cuối là <strong>n</strong> (L). Trong “thích”, phụ âm cuối là <strong>ch</strong> (RB). Trong “sông”, phụ âm cuối là <strong>ng</strong> (B). Trong “kịp”, phụ âm cuối là <strong>p</strong> (P). Trong “tay”, âm cuối là <strong>y</strong> (dùng ‘j’/FP kết hợp nguyên âm ‘ă’/AE). Trong “tao”, âm cuối là <strong>o</strong> (dùng ‘w’/F kết hợp nguyên âm ‘a’/A). Âm tiết “ba” không có phụ âm cuối.</li>
+</ul>
+</li>
+<li>
+<p><strong>Nguyên âm chính:</strong> Là hạt nhân của âm tiết, có thể là nguyên âm đơn (a, ă, â, e, ê, i, o, ô, ơ, u, ư, y) hoặc nguyên âm đôi/ba (ai, ao, ưa, iê/ia, uô/ua, ươ/ưa,…). Khi tách, cần xác định nguyên âm gốc (không kèm dấu thanh). Lưu ý các biến thể như iê/ia, uô/ua, ươ/ưa phụ thuộc vào việc có phụ âm cuối hay không.</p>
+<ul>
+<li><em>Ví dụ:</em> Trong “tiếng”, nguyên âm chính là <strong>iê</strong> (OEU). Trong “huyền”, nguyên âm chính là <strong>iê</strong> (OEU), và âm tiết này có <strong>âm đệm</strong> (cần nhấn S trái). Trong “học”, nguyên âm chính là <strong>o</strong> (O). Trong “ba”, nguyên âm chính là <strong>a</strong> (A). Trong “tuân” (có âm đệm), nguyên âm chính là <strong>â</strong> (AO). Trong “chia”, nguyên âm chính là <strong>ia</strong> (OEU).</li>
+</ul>
+</li>
+<li>
+<p><strong>Âm đệm:</strong> Là bán nguyên âm /w/ xuất hiện ngay sau phụ âm đầu (nếu có) và trước nguyên âm chính. Trong chữ quốc ngữ, âm đệm thường được thể hiện bằng chữ ‘o’ (khi đi với a, ă, e, oe) hoặc ‘u’ (khi đi với các nguyên âm còn lại, và sau phụ âm ‘q’). Trong bộ gõ này, sự có mặt của âm đệm được biểu thị bằng việc nhấn thêm phím <strong>‘S’</strong> bên trái trong tổ hợp phím.</p>
+<ul>
+<li><em>Ví dụ:</em> Trong “hoa”, “hòe”, có âm đệm /w/ viết là <strong>‘o’</strong> (cần nhấn S trái). Trong “tuần”, “huệ”, có âm đệm /w/ viết là <strong>‘u’</strong> (cần nhấn S trái). Âm tiết “lan” không có âm đệm (không nhấn S trái).</li>
+<li>Đặc biệt, các âm tiết bắt đầu bằng “qu-” trong tiếng Việt (ví dụ: “qua”, “quê”, “quý”) luôn luôn có âm đệm /w/. Trong bộ gõ này, ta gõ chúng bằng cách kết hợp phím <strong>K</strong> (đại diện cho âm /k/ của chữ ‘q’) và nhấn thêm phím <strong>S</strong> bên trái (để biểu thị âm đệm /w/). Đây là quy ước của bộ gõ, dù cách phát âm có thể có khác biệt theo vùng miền.</li>
+</ul>
+</li>
+<li>
+<p><strong>Phụ âm đầu:</strong> Là phụ âm đứng ở vị trí đầu tiên của âm tiết, trước âm đệm (nếu có) và nguyên âm chính. Có thể là phụ âm đơn (t, v, x,…) hoặc phụ âm ghép (ch, kh, ng/ngh, tr, gi,…). Một số âm tiết không có phụ âm đầu, bắt đầu trực tiếp bằng nguyên âm (ví dụ: “an”, “yêu”, “ông”). Lưu ý các biến thể chính tả như c/k/q, g/gh, ng/ngh phụ thuộc vào nguyên âm hoặc âm đệm đứng sau. Như đã đề cập ở phần Âm đệm, chữ ‘q’ (luôn đi với ‘u’) được xử lý bằng phím <strong>K</strong> + phím <strong>S</strong> trái.</p>
+<ul>
+<li><em>Ví dụ:</em> Trong “tiếng”, phụ âm đầu là <strong>t</strong> (T). Trong “huyền”, phụ âm đầu là <strong>h</strong> (H). Trong “học”, phụ âm đầu là <strong>h</strong> (H). Trong “nghiêng”, phụ âm đầu là <strong>ngh</strong> (TPW). Trong “qua”, phụ âm đầu là /k/ được gõ bằng <strong>K</strong> (và có âm đệm S trái). Trong “yêu”, không có phụ âm đầu.</li>
+</ul>
+</li>
+</ol>
+<p><strong>Quy trình tách âm tiết gợi ý:</strong></p>
+<p>Ta có thể tách theo thứ tự sau:</p>
+<ol>
+<li>Xác định <strong>Thanh điệu</strong> (tra Bảng Thanh Điệu).</li>
+<li>Xác định <strong>Phụ âm cuối</strong> (tra Bảng Âm Cuối).</li>
+<li>Xác định <strong>Nguyên âm chính</strong> (sau khi bỏ dấu thanh và phụ âm cuối, tra Bảng Nguyên Âm).</li>
+<li>Xác định có <strong>Âm đệm</strong> hay không (dựa vào chữ ‘o’/‘u’ sau phụ âm đầu, quy tắc với ‘qu’, hoặc nếu cần nhấn phím <strong>S</strong> bên trái).</li>
+<li>Xác định <strong>Phụ âm đầu</strong> (phần còn lại ở đầu âm tiết, nếu có, tra Bảng Âm Đầu).</li>
+</ol>
+<p>Sau khi tách xong 5 thành phần này (một số thành phần có thể không có), ta có thể tra các bảng để tìm ra tổ hợp phím Plover tương ứng cần nhấn. <strong>Hãy nhớ, nếu âm tiết có âm đệm, ta phải nhấn thêm phím ‘S’ ở bên trái vào tổ hợp phím.</strong></p>
+<p><strong>Lưu ý về các trường hợp đặc biệt (ví dụ: “đau”/“đao”, “thay”/“thai”):</strong></p>
+<ul>
+<li>
+<p><strong>“đao” và “đau”:</strong></p>
+<ul>
+<li>“đao” = đ + ao = đ (TK) + a (A) + o/w (F). Tổ hợp phím: <strong>TKAF</strong>. (Logic: Nguyên âm ‘a’/A + Âm cuối ‘w’/F -&gt; vần “ao”).</li>
+<li>“đau” = đ + au = đ (TK) + ă (AE) + u/w (F). Tổ hợp phím: <strong>TKAEF</strong>. (Logic: Nguyên âm ‘ă’/AE + Âm cuối ‘w’/F -&gt; vần “au”. Dùng phím AE cho ‘ă’ để tạo ra âm cuối ‘u’ thay vì ‘o’).</li>
+</ul>
+</li>
+<li>
+<p><strong>“thai” và “thay”:</strong></p>
+<ul>
+<li>“thai” = th + ai = th (TH) + a (A) + i/j (FP). Tổ hợp phím: <strong>THAFP</strong>. (Logic: Nguyên âm ‘a’/A + Âm cuối ‘j’/FP -&gt; vần “ai”).</li>
+<li>“thay” = th + ay = th (TH) + ă (AE) + y/j (FP). Tổ hợp phím: <strong>THAEFP</strong>. (Logic: Nguyên âm ‘ă’/AE + Âm cuối ‘j’/FP -&gt; vần “ay”. Dùng phím AE cho ‘ă’ để tạo ra âm cuối ‘y’ thay vì ‘i’).</li>
+</ul>
+</li>
+</ul>
+<h2 id="ráp-thành-tổ-hợp-phím"><a class="header" href="#ráp-thành-tổ-hợp-phím">Ráp thành tổ hợp phím</a></h2>
+<p><strong>Đầu tiên, nếu có âm đệm thì nhớ nhấn phím S ở bên trái trong tổ hợp phím.</strong> Sau đó, với những thành phần khác của âm tiết, xem các bảng sau:</p>
+<p><strong>Bảng Âm Đầu</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th style="text-align: left">Tổ hợp phím</th><th style="text-align: left">Âm Tiếng Việt</th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align: left">PW</td><td style="text-align: left">b</td></tr>
+<tr><td style="text-align: left">K</td><td style="text-align: left">c</td></tr>
+<tr><td style="text-align: left">KH</td><td style="text-align: left">ch</td></tr>
+<tr><td style="text-align: left">KWR</td><td style="text-align: left">d</td></tr>
+<tr><td style="text-align: left">TK</td><td style="text-align: left">đ</td></tr>
+<tr><td style="text-align: left">TP</td><td style="text-align: left">ph</td></tr>
+<tr><td style="text-align: left">TKPW</td><td style="text-align: left">g</td></tr>
+<tr><td style="text-align: left">H</td><td style="text-align: left">h</td></tr>
+<tr><td style="text-align: left">KWH</td><td style="text-align: left">gi</td></tr>
+<tr><td style="text-align: left">KHR</td><td style="text-align: left">kh</td></tr>
+<tr><td style="text-align: left">HR</td><td style="text-align: left">l</td></tr>
+<tr><td style="text-align: left">PH</td><td style="text-align: left">m</td></tr>
+<tr><td style="text-align: left">TPH</td><td style="text-align: left">n</td></tr>
+<tr><td style="text-align: left">TPR</td><td style="text-align: left">nh</td></tr>
+<tr><td style="text-align: left">TPW</td><td style="text-align: left">ng/ngh</td></tr>
+<tr><td style="text-align: left">P</td><td style="text-align: left">p</td></tr>
+<tr><td style="text-align: left">R</td><td style="text-align: left">r</td></tr>
+<tr><td style="text-align: left">KP</td><td style="text-align: left">s</td></tr>
+<tr><td style="text-align: left">T</td><td style="text-align: left">t</td></tr>
+<tr><td style="text-align: left">TH</td><td style="text-align: left">th</td></tr>
+<tr><td style="text-align: left">TR</td><td style="text-align: left">tr</td></tr>
+<tr><td style="text-align: left">W</td><td style="text-align: left">v</td></tr>
+<tr><td style="text-align: left">WR</td><td style="text-align: left">x</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Bảng Nguyên Âm</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th style="text-align: left">Tổ hợp phím</th><th style="text-align: left">Nguyên Âm Tiếng Việt</th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align: left">OEU</td><td style="text-align: left">iê/ia</td></tr>
+<tr><td style="text-align: left">AEU</td><td style="text-align: left">ua/uô</td></tr>
+<tr><td style="text-align: left">AOE</td><td style="text-align: left">ưa/ươ</td></tr>
+<tr><td style="text-align: left">AOU</td><td style="text-align: left">ư</td></tr>
+<tr><td style="text-align: left">OU</td><td style="text-align: left">ơ</td></tr>
+<tr><td style="text-align: left">OE</td><td style="text-align: left">ô</td></tr>
+<tr><td style="text-align: left">O</td><td style="text-align: left">o</td></tr>
+<tr><td style="text-align: left">AU</td><td style="text-align: left">ê</td></tr>
+<tr><td style="text-align: left">E</td><td style="text-align: left">e</td></tr>
+<tr><td style="text-align: left">EU</td><td style="text-align: left">i</td></tr>
+<tr><td style="text-align: left">A</td><td style="text-align: left">a</td></tr>
+<tr><td style="text-align: left">AE</td><td style="text-align: left">ă</td></tr>
+<tr><td style="text-align: left">AO</td><td style="text-align: left">â</td></tr>
+<tr><td style="text-align: left">U</td><td style="text-align: left">u</td></tr>
+<tr><td style="text-align: left">AOEU</td><td style="text-align: left">y</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Bảng Âm Cuối</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th style="text-align: left">Tổ hợp phím</th><th style="text-align: left">Âm Cuối Tiếng Việt</th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align: left">FP</td><td style="text-align: left">j</td></tr>
+<tr><td style="text-align: left">F</td><td style="text-align: left">w</td></tr>
+<tr><td style="text-align: left">P</td><td style="text-align: left">p</td></tr>
+<tr><td style="text-align: left">R</td><td style="text-align: left">t</td></tr>
+<tr><td style="text-align: left">FR</td><td style="text-align: left">c</td></tr>
+<tr><td style="text-align: left">RB</td><td style="text-align: left">ch</td></tr>
+<tr><td style="text-align: left">PB</td><td style="text-align: left">nh</td></tr>
+<tr><td style="text-align: left">L</td><td style="text-align: left">n</td></tr>
+<tr><td style="text-align: left">PL</td><td style="text-align: left">m</td></tr>
+<tr><td style="text-align: left">B</td><td style="text-align: left">ng</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Bảng Thanh Điệu</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th style="text-align: left">Tổ hợp phím</th><th style="text-align: left">Thanh Điệu Tiếng Việt</th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align: left">T</td><td style="text-align: left">sắc</td></tr>
+<tr><td style="text-align: left">S</td><td style="text-align: left">huyền</td></tr>
+<tr><td style="text-align: left">G</td><td style="text-align: left">hỏi</td></tr>
+<tr><td style="text-align: left">TS</td><td style="text-align: left">ngã</td></tr>
+<tr><td style="text-align: left">GS</td><td style="text-align: left">nặng</td></tr>
+</tbody>
+</table>
+</div>
+<h1 id="gõ-số"><a class="header" href="#gõ-số">Gõ số</a></h1>
+<p><strong>Với những người dùng bàn phím bình thường:</strong></p>
+<ul>
+<li>Cứ gõ nó như lâu nay thôi, trên bàn phím QWERTY dùng phím gì cho số thì khi gõ tốc kí vẫn dùng phím đó.</li>
+<li>Cấu hình Plover mặc định nó gán hết mấy phím số thành phím #. Vô phần Configure, chọn Machine, chọn Keyboard rồi sửa Keymap, xóa hết mấy cái dấu # đi.</li>
+<li>Tại vì cái bộ gõ này có dùng phím # để viết hoa chữ cái đầu (xem phần sau), nên gán phím Q trên bàn phím QWERTY thành phím #. Vậy cho nó tiện.</li>
+</ul>
+<p><strong>Với những người đã tốn tiền mua bàn phím tốc kí chuyên dụng:</strong> nạp từ điển này: https://github.com/StenoHarri/Harri_numbers</p>
+<h1 id="viết-hoa-chữ-cái-đầu"><a class="header" href="#viết-hoa-chữ-cái-đầu">Viết hoa chữ cái đầu</a></h1>
+<p>Để viết hoa chữ cái đầu, ta bấm giữ thêm phím # trong tổ hợp phím.</p>
+<h1 id="gõ-các-kí-tự-đặc-biệt"><a class="header" href="#gõ-các-kí-tự-đặc-biệt">Gõ các kí tự đặc biệt</a></h1>
+<p><strong>Với những người dùng bàn phím bình thường:</strong></p>
+<ul>
+<li>Cứ gõ nó như lâu nay thôi, trên bàn phím QWERTY dùng phím gì cho kí tự đặc biệt thì khi gõ tốc kí vẫn dùng phím đó.</li>
+<li>Cấu hình Plover mặc định có vô hiệu hóa một số phím trên bàn phím. Vô phần Configure, chọn Machine, chọn Keyboard rồi sửa Keymap, xóa hết mấy cái no-op.</li>
+</ul>
+<p><strong>Với những người đã tốn tiền mua bàn phím tốc kí chuyên dụng:</strong> thôi cố tự định nghĩa tổ hợp phím cho mấy kí tự đặc biệt đi :)) hoặc là nạp từ điển này cho đỡ cay: https://github.com/EPLHREU/emily-symbols</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="elasticlunr-ef4e11c1.min.js"></script>
+        <script src="mark-09e88c2c.min.js"></script>
+        <script src="searcher-c2a407aa.js"></script>
+
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>
