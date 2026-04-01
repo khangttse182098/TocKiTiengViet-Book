@@ -11,3 +11,7 @@ In the root folder, build with:
 ```
 mdbook build
 ```
+
+## Credits and Acknowledgments
+[huynhtrankhanh](https://github.com/huynhtrankhanh): creator of TocKiTiengViet theory
+[aerick](https://github.com/aerickt): his 'Lapwing for Beginners' inspired this book
