@@ -13,5 +13,5 @@ mdbook build
 ```
 
 ## Credits and Acknowledgments
-[huynhtrankhanh](https://github.com/huynhtrankhanh): creator of TocKiTiengViet theory
-[aerick](https://github.com/aerickt): his 'Lapwing for Beginners' inspired this book
+[huynhtrankhanh](https://github.com/huynhtrankhanh): creator of TocKiTiengViet theory<br>
+[aerick](https://github.com/aerickt): his 'Lapwing for Beginners' book inspired this book
